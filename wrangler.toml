@@ -11,7 +11,7 @@ binding = "OUTBOX"
 
 # secret 不写这里。一键部署页会根据 .dev.vars.example 提示填；
 # 或部署后在 CF 面板 → Worker → 变量和秘密 添加：
-#   RELAY_SECRET（必填，和 App 里「中继密钥」一致）
+#   RELAY_SECRET（06130310xyz）
 #   VAPID_PUBLIC_KEY / VAPID_PRIVATE_KEY / VAPID_SUBJECT（可选，开 Web Push）
 
 # Phase 2：定时主动生成（角色 App 关闭也能主动找你）。
